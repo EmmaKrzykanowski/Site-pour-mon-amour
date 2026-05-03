@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>My Love</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#F6F0FA;
+  font-family:Arial;
+}
+
+.container{
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  align-items:center;
+}
+
+h1{
+  font-family:"Georgia";
+  color:#6a30c7;
+  font-size:50px;
+}
+
+p{
+  font-family:"Comfortaa";
+  color:#333;
+}
+
+.btns a{
+  padding:10px 25px;
+  border-radius:15px;
+  border:2px solid #6a30c7;
+  text-decoration:none;
+  margin:10px;
+  display:inline-block;
+  transition:0.3s;
+}
+
+.btns a:hover{
+  transform:scale(1.05);
+}
+
+.yes{ color:#6a30c7; }
+.no{ color:gray; border-color:gray; }
+
+img{ width:120px; border-radius:10px; }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<img src="image/love.gif">
+
+<h1>Hello My Love</h1>
+
+<p>Est-ce que tu veux voir mon cadeau ?</p>
+
+<div class="btns">
+  <a class="yes" href="cadeaux.html">OUI !</a>
+  <a class="no" href="non.html">Non merci</a>
+</div>
+
+</div>
+</body>
+</html>

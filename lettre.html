@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Lettre</title>
+
+<style>
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#F6F0FA;
+  font-family:Arial;
+}
+
+/* conteneur principal */
+.container{
+  width:80%;
+  max-width:750px;
+  text-align:center;
+}
+
+/* titre */
+h1{
+  font-family:Georgia;
+  color:#6a30c7;
+  font-size:42px;
+  margin-bottom:30px;
+}
+
+/* paragraphes */
+p{
+  font-family:Comfortaa;
+  color:#333;
+  line-height:1.7;
+  margin:18px 0;
+  opacity:0;
+  transform:translateY(15px);
+  animation:fadeUp 0.8s forwards;
+}
+
+/* apparition progressive */
+p:nth-of-type(1){animation-delay:0.3s;}
+p:nth-of-type(2){animation-delay:0.6s;}
+p:nth-of-type(3){animation-delay:0.9s;}
+p:nth-of-type(4){animation-delay:1.2s;}
+p:nth-of-type(5){animation-delay:1.5s;}
+p:nth-of-type(6){animation-delay:1.8s;}
+p:nth-of-type(7){animation-delay:2.1s;}
+
+@keyframes fadeUp{
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* bouton retour */
+a{
+  display:inline-block;
+  margin-top:40px;
+  padding:12px 25px;
+  border:2px solid #6a30c7;
+  border-radius:12px;
+  text-decoration:none;
+  color:#6a30c7;
+  transition:0.3s;
+  font-weight:bold;
+}
+
+a:hover{
+  background:#6a30c7;
+  color:white;
+  transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Mon amour, mon évidence</h1>
+
+<p>Faire ce site pour toi, ça me rend vraiment heureuse.</p>
+
+<p>J’avais envie de créer quelque chose qui reste, quelque chose que tu peux revoir encore et encore, comme un petit coin de nous deux.</p>
+
+<p>C’est ma façon à moi de te montrer à quel point tu comptes pour moi, autrement qu’avec des mots dits à la va-vite.</p>
+
+<p>Depuis que tu es là, beaucoup de choses ont changé dans ma vie.</p>
+
+<p>Tu apportes une douceur, une présence, une stabilité que je ne pensais pas forcément trouver.</p>
+
+<p>Avec toi, tout paraît plus simple, plus vrai. Et même dans les moments compliqués, je sais que tu es là, et ça change tout.</p>
+
+<p>J’aime nos moments ensemble, nos discussions, nos délires, et même nos silences.</p>
+
+<p>Je t’aime <i>fort</i>.</p>
+
+<a href="cadeaux.html">Retour</a>
+
+</div>
+
+</body>
+</html>

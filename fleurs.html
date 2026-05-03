@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Nos fleurs</title>
+
+<style>
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#F6F0FA;
+  font-family:Arial;
+}
+
+/* conteneur */
+.container{
+  width:85%;
+  max-width:900px;
+  text-align:center;
+}
+
+/* grande carte */
+.card{
+  border:3px solid #6a30c7;
+  border-radius:18px;
+  background:white;
+  padding:25px;
+  transform:scale(0.9);
+  animation:zoom 0.8s forwards;
+  box-shadow:0 15px 30px rgba(106,48,199,0.2);
+}
+
+@keyframes zoom{
+  to{transform:scale(1);}
+}
+
+/* image fleur */
+.card img{
+  width:100%;
+  max-width:500px;
+  border-radius:15px;
+  border:2px solid #6a30c7;
+}
+
+/* titre */
+h1{
+  color:#6a30c7;
+  font-family:Georgia;
+  margin-top:15px;
+}
+
+/* sous titre */
+h2{
+  color:#6a30c7;
+  font-family:Comfortaa;
+  margin-top:10px;
+  text-decoration:underline;
+}
+
+/* petit texte */
+.small{
+  color:#444;
+  font-size:14px;
+  margin-bottom:15px;
+}
+
+/* citations autour */
+.quote{
+  opacity:0;
+  animation:fade 1s forwards;
+  border:2px solid #6a30c7;
+  background:white;
+  border-radius:12px;
+  padding:10px;
+  color:#6a30c7;
+  margin:10px;
+  display:inline-block;
+}
+
+.q1{animation-delay:0.5s;}
+.q2{animation-delay:1s;}
+.q3{animation-delay:1.5s;}
+.q4{animation-delay:2s;}
+
+@keyframes fade{
+  to{opacity:1;}
+}
+
+/* section bas */
+.separator{
+  margin:30px 0;
+  border-top:2px dashed #6a30c7;
+}
+
+.bottom-title{
+  font-size:28px;
+  color:#6a30c7;
+  font-family:Georgia;
+}
+
+/* retour */
+a{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  border:2px solid #6a30c7;
+  border-radius:12px;
+  color:#6a30c7;
+  text-decoration:none;
+}
+
+a:hover{
+  background:#6a30c7;
+  color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- GRAND ENCART -->
+  <div class="card">
+
+    <!-- IMAGE À REMPLACER -->
+    <img src="image/plumeria-Photoroom.png" alt="fleurs">
+
+    <h1>Plumeria’s soul</h1>
+    <h2>tes fleurs préférées</h2>
+    <p class="small">Un petit espace rien qu’à toi 🌸</p>
+
+    <!-- CITATIONS QUI APPARAISSENT -->
+    <div class="quote q1">“Cette fleur me fait penser à toi.”</div>
+    <div class="quote q2">“Douce comme ton sourire.”</div>
+    <div class="quote q3">“Je la trouve aussi belle que toi.”</div>
+    <div class="quote q4">“Elle représente la paix que tu m’apportes.”</div>
+
+  </div>
+
+  <!-- SEPARATION -->
+  <div class="separator"></div>
+
+  <div class="bottom-title">Fleurs virtuelles</div>
+
+  <a href="cadeaux.html">Retour</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Notre musique</title>
+
+<style>
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#F6F0FA;
+  font-family:Arial;
+}
+
+/* conteneur */
+.container{
+  text-align:center;
+  width:80%;
+  max-width:800px;
+}
+
+/* titre */
+h1{
+  font-family:Georgia;
+  color:#6a30c7;
+  font-size:42px;
+  margin-bottom:20px;
+}
+
+/* lecteur vidéo */
+iframe{
+  width:100%;
+  max-width:600px;
+  height:340px;
+  border-radius:15px;
+  border:3px solid #6a30c7;
+  box-shadow:0 10px 20px rgba(106,48,199,0.2);
+}
+
+/* texte */
+p{
+  margin-top:20px;
+  font-family:Comfortaa;
+  color:#444;
+  opacity:0;
+  animation:fade 1s forwards;
+  animation-delay:0.8s;
+}
+
+@keyframes fade{
+  to{opacity:1;}
+}
+
+/* retour */
+a{
+  display:inline-block;
+  margin-top:30px;
+  padding:12px 25px;
+  border:2px solid #6a30c7;
+  border-radius:12px;
+  text-decoration:none;
+  color:#6a30c7;
+  transition:0.3s;
+}
+
+a:hover{
+  background:#6a30c7;
+  color:white;
+  transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Cette musique me rappelle nous</h1>
+
+<!-- vidéo -->
+<iframe 
+width="100%" 
+max-width="600" 
+height="340"
+src="https://www.youtube.com/embed/dElRVQFqj-k"
+title="YouTube video player"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen>
+</iframe>
+
+<p>J’adore cette musique, elle me fait penser à toi à chaque écoute &lt;3</p>
+
+<a href="cadeaux.html">Retour</a>
+
+</div>
+
+</body>
+</html>
